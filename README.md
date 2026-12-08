@@ -67,7 +67,7 @@ Meu foco é **desenvolvimento Back-end com Java**. Hoje estudo e pratico a cria�
 
 ## 🚀 Projetos
 
-### 💈 [GestorDeBarbearia](https://github.com/thiagohenriquebdev/GestorDeBarbearia)
+### 💈 [GestorDeBarbearia](https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-)
 
 API REST para gestão de uma barbearia: **fila de atendimento**, clientes, produtos, categorias e pagamentos.
 
@@ -78,7 +78,7 @@ API REST para gestão de uma barbearia: **fila de atendimento**, clientes, produ
 - Relatório de estoque de produtos
 - Tratamento global de exceções e validação das requisições
 
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA%2FHibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![H2](https://img.shields.io/badge/H2-1F6FEB?style=flat-square)
