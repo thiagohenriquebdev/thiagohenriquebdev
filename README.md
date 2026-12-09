@@ -1,118 +1,180 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║  README DE PERFIL — Thiago Henrique · Java Back-end Developer    ║
+  ╠══════════════════════════════════════════════════════════════════╣
+  ║  Os SVGs ficam na pasta /assets do repositório thiagohenriquebdev ║
+  ║  Novo projeto: duplique assets/project-template.svg, edite os    ║
+  ║  textos e copie um bloco "PROJECT CARD" da seção 03.             ║
+  ╚══════════════════════════════════════════════════════════════════╝
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="banner.png" alt="Thiago Henrique - Java Back-end Developer" width="100%">
+  <img src="./assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
 </p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/thiagohenriquedev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:thiagohenriqueb.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Disponível_para-Estágio_e_Júnior-2ea44f?style=for-the-badge" alt="Disponível para Estágio e Júnior">
+  <a href="https://github.com/thiagohenriquebdev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&height=40&lines=Spring+Boot+%E2%80%A2+APIs+REST+%E2%80%A2+JPA%2FHibernate;Arquitetura+em+camadas+inspirada+em+DDD;C%C3%B3digo+limpo+%3E+c%C3%B3digo+esperto;Aberto+a+Est%C3%A1gio+e+Desenvolvedor+J%C3%BAnior" alt="Typing SVG" />
+  </a>
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-39FF88?style=for-the-badge&labelColor=0A0F1C" alt="Open to work" />
+  <img src="https://img.shields.io/badge/FOCO-EST%C3%81GIO_%7C_J%C3%9ANIOR-00D9FF?style=for-the-badge&labelColor=0A0F1C" alt="Estágio ou Júnior" />
+  <img src="https://img.shields.io/badge/BASE-S%C3%83O_JOS%C3%89_DO_RIO_PRETO_SP-8B5CF6?style=for-the-badge&labelColor=0A0F1C" alt="São José do Rio Preto - SP" />
+</p>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<!-- ═══════════════════════ 01 · SOBRE MIM ═══════════════════════ -->
+<img src="./assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" />
+```yaml
+# ~/system/profile.yml ─────────────────────────────────── [ boot: ok ]
+user:          Thiago Henrique
+role:          Java Back-end Developer
+education:     Ciência da Computação @ UNIP · 6º semestre · formatura dez/2027
+location:      São José do Rio Preto — SP, Brasil
+stack:         Java 25 · Spring Boot · Spring Data JPA · Hibernate · MySQL
+building:      APIs RESTful com validação, DTOs e tratamento global de exceções
+architecture:  [ camadas, DDD (domain/application/infrastructure), SOLID, Clean Arch ]
+languages:     Português (nativo) · Inglês (intermediário B1, cursando)
+mindset:       aprendizado contínuo + projetos práticos
+status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
+```
+Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.
+<!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
+<img src="./assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,git,github,idea,postman&theme=dark&perline=9" alt="Tech icons" />
+</p>
+<table align="center">
+  <tr>
+    <td align="center" width="190"><code>⟨ BACK-END ⟩</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java_25-0A0F1C?style=for-the-badge&logo=openjdk&logoColor=00D9FF" alt="Java 25" />
+      <img src="https://img.shields.io/badge/Spring_Boot-0A0F1C?style=for-the-badge&logo=springboot&logoColor=00D9FF" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Spring_MVC-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring MVC" />
+      <img src="https://img.shields.io/badge/Spring_Data_JPA-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring Data JPA" />
+      <img src="https://img.shields.io/badge/Hibernate-0A0F1C?style=for-the-badge&logo=hibernate&logoColor=00D9FF" alt="Hibernate" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Bean_Validation-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Bean Validation" />
+      <img src="https://img.shields.io/badge/%E2%97%86-JDBC-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="JDBC" />
+      <img src="https://img.shields.io/badge/%E2%97%86-APIs_RESTful-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="APIs RESTful" />
+      <img src="https://img.shields.io/badge/%E2%97%86-HTTP_%2F_JSON-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="HTTP / JSON" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><code>⟨ BANCO DE DADOS ⟩</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-0A0F1C?style=for-the-badge&logo=mysql&logoColor=8B5CF6" alt="MySQL" />
+      <img src="https://img.shields.io/badge/%E2%97%86-SQL-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="SQL" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Modelagem_Relacional-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="Modelagem relacional" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><code>⟨ FERRAMENTAS ⟩</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-0A0F1C?style=for-the-badge&logo=git&logoColor=E6EDF3" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-0A0F1C?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
+      <img src="https://img.shields.io/badge/IntelliJ_IDEA-0A0F1C?style=for-the-badge&logo=intellijidea&logoColor=E6EDF3" alt="IntelliJ IDEA" />
+      <img src="https://img.shields.io/badge/Maven-0A0F1C?style=for-the-badge&logo=apachemaven&logoColor=E6EDF3" alt="Maven" />
+      <img src="https://img.shields.io/badge/Postman-0A0F1C?style=for-the-badge&logo=postman&logoColor=E6EDF3" alt="Postman" />
+      <img src="https://img.shields.io/badge/Spring_Tool_Suite-0A0F1C?style=for-the-badge&logo=spring&logoColor=E6EDF3" alt="Spring Tool Suite" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><code>⟨ ARQUITETURA ⟩</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/%E2%97%86-Arquitetura_em_Camadas-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Arquitetura em camadas" />
+      <img src="https://img.shields.io/badge/%E2%97%86-DDD-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="DDD" />
+      <img src="https://img.shields.io/badge/%E2%97%86-SOLID-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="SOLID" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Clean_Architecture-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Clean Architecture" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Orienta%C3%A7%C3%A3o_a_Objetos-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Programação Orientada a Objetos" />
+    </td>
+  </tr>
+</table>
+<!-- ════════════════════ 03 · FEATURED PROJECTS ═════════════════ -->
+<img src="./assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" />
+<!-- PROJECT CARD ▸ Gestor de Barbearia -->
+<a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-">
+  <img src="./assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
+</a>
+Fila por ordem de chegada (entrada, chamada do próximo, finalização) com horários de chegada, início e fim registrados via `java.time.Instant`
+Modelagem relacional de clientes, atendimentos, itens, produtos, serviços e categorias, com baixa de estoque ao incluir itens
+Finalização com forma de pagamento (Pix, cartão, dinheiro), relatório diário de vendas, dashboard semanal e exportação para planilha
+Bean Validation + tratamento global de exceções com `@ControllerAdvice`, retornando os status HTTP adequados
+Camadas `domain`, `application` e `infrastructure` (inspiradas em DDD), com DTOs separando regras de negócio da camada web
+Em implementação: autenticação e autorização com Spring Security e JWT
+<br />
+<!-- PROJECT CARD ▸ LoginSystem -->
+<a href="https://github.com/thiagohenriquebdev?tab=repositories">
+  <img src="./assets/project-loginsystem.svg" width="100%" alt="LoginSystem — em breve" />
+</a>
+Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo publicados.
+<!--
+  PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
 
----
+<br />
+<a href="https://github.com/thiagohenriquebdev/NOME-DO-REPOSITORIO">
+  <img src="./assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
+</a>
 
-## 👨‍💻 Sobre mim
-
-Sou estudante do **6º semestre de Ciência da Computação** na Universidade Paulista (UNIP), em São José do Rio Preto – SP, com previsão de formatura em **dezembro de 2027**.
-
-Meu foco é **desenvolvimento Back-end com Java**. Hoje estudo e pratico a criação de APIs REST com **Spring Boot**, a modelagem de entidades e relacionamentos com **JPA/Hibernate**, a organização em camadas (controller, service, repository) e o tratamento de exceções.
-
-**Disponibilidade:** oportunidades de **Estágio** ou **Desenvolvedor Júnior** em Back-end Java
-
----
-
-## 🛠️ Tecnologias
-
-**Linguagem**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frameworks e persistência**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Banco de dados**
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**APIs**
-
-![REST API](https://img.shields.io/badge/API_REST-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
----
-
-## 📚 Conhecimentos técnicos
-
-- **Orientação a Objetos:** encapsulamento, herança, polimorfismo e uso de enums para regras de domínio
-- **APIs REST:** endpoints com `GET`, `POST`, `PUT` e `DELETE`, uso de `ResponseEntity` e status HTTP
-- **CRUD completo** organizado em camadas: `Resource` → `Service` → `Repository`
-- **JPA / Hibernate:** mapeamento de entidades e relacionamentos `@OneToMany`, `@ManyToOne`, `@ManyToMany`, `@OneToOne` e chave composta com `@EmbeddedId`
-- **DTOs** para separar os dados de entrada e saída da API
-- **Tratamento de exceções** centralizado com `@ControllerAdvice` e exceções personalizadas (`ResourceNotFoundException`, `DataBaseException`)
-- **Validação de dados** com Bean Validation (`@Valid`)
-- **Banco de dados:** SQL, MySQL, H2 para desenvolvimento e configuração de datasource no Spring
-- **Versionamento** com Git e GitHub
-
----
-
-## 🚀 Projetos
-
-### 💈 [GestorDeBarbearia](https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-)
-
-API REST para gestão de uma barbearia: **fila de atendimento**, clientes, produtos, categorias e pagamentos.
-
-- Fila de atendimento: entrada do cliente, chamada do próximo e finalização do atendimento
-- CRUD de clientes, produtos e categorias
-- Registro de itens consumidos no atendimento, com chave composta (`@EmbeddedId`)
-- Pagamento vinculado ao atendimento, com status e forma de pagamento em enums
-- Relatório de estoque de produtos
-- Tratamento global de exceções e validação das requisições
-
-![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA%2FHibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![H2](https://img.shields.io/badge/H2-1F6FEB?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-
-### 📦 [CRUD-Endpoint](https://github.com/thiagohenriquebdev/CRUD-Endpoint)
-
-API REST de **controle de estoque de produtos**, com CRUD completo.
-
-- Endpoints de cadastro, consulta, atualização e remoção de produtos
-- DTOs de requisição e resposta (`ProdutoRequest` / `ProdutoResponse`)
-- Tratamento global de exceções com `ResourceNotFoundException`
-- Persistência em MySQL com Spring Data JPA
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-
----
-
-## 🎯 Objetivos profissionais
-
-- Atuar como **Estagiário ou Desenvolvedor Júnior Back-end Java**, contribuindo com a equipe em projetos reais
-- Aprofundar meus conhecimentos em **testes automatizados** (JUnit e Mockito), **Spring Security** e **Docker**
-- Escrever código limpo, documentado e fácil de manter, aprendendo com code reviews e com profissionais mais experientes
-
----
-
-## 📫 Contato
-
-<p>
-  <a href="https://www.linkedin.com/in/thiagohenriquedev"><img src="https://img.shields.io/badge/LinkedIn-thiagohenriquedev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:thiagohenriqueb.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-thiagohenriqueb.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://github.com/thiagohenriquebdev"><img src="https://img.shields.io/badge/GitHub-thiagohenriquebdev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+- Destaque 1
+- Destaque 2
+<!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
+<img src="./assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" />
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=thiagohenriquebdev&show_icons=true&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&icon_color=8B5CF6&text_color=E6EDF3&ring_color=00D9FF&include_all_commits=true&custom_title=SYSTEM%20STATS" alt="GitHub Stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thiagohenriquebdev&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&text_color=E6EDF3&custom_title=LANGUAGES" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=thiagohenriquebdev&locale=pt_BR&hide_border=true&border_radius=12&background=05070D&stroke=12203A&ring=8B5CF6&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=8B5CF6&dates=7D8AA5" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thiagohenriquebdev&bg_color=05070D&color=E6EDF3&title_color=00D9FF&line=00D9FF&point=8B5CF6&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=CONTRIBUTION%20ACTIVITY" alt="Gráfico de contribuições" />
+</p>
+<!-- ═══════════════════ 05 · CURRENTLY LEARNING ══════════════════ -->
+<img src="./assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" />
+```text
+PID   MODULE                                   STATUS
+───   ──────────────────────────────────────   ─────────────
+101   Spring Security + JWT                    ▶ implementando
+102   Testes automatizados (JUnit 5, Mockito)  ▶ em estudo
+103   Docker                                   ▶ em estudo
+104   CI/CD                                    ▶ em estudo
+105   AWS — fundamentos de cloud               ▶ em estudo
+```
+<!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
+<img src="./assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" />
+Status	Formação	Instituição	Carga
+🟣 cursando	Bacharelado em Ciência da Computação — 6º semestre, conclusão prevista dez/2027	UNIP · São José do Rio Preto	—
+🔵 em andamento	Bootcamp CI&T – Java AI Copilot — Java, APIs REST, Spring Boot, CI/CD, GitHub Copilot e IA generativa	DIO	53 h
+🔵 em andamento	Formação AWS Cloud Foundations — EC2, redes, bancos de dados, armazenamento, segurança e DevOps na AWS	DIO	48 h
+🟢 concluído	Java POO + Projetos — POO, UML, JDBC, SQL, Spring Boot e JPA/Hibernate	Udemy	54 h
+<!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
+<img src="./assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" />
+[ ] Conquistar a primeira vaga como Estagiário ou Desenvolvedor Júnior Back-end Java
+[ ] Cobrir meus projetos com testes automatizados (JUnit 5 e Mockito)
+[ ] Concluir a autenticação com Spring Security + JWT no Gestor de Barbearia
+[ ] Aplicar Docker e CI/CD nos meus projetos
+[ ] Fazer o deploy do Gestor de Barbearia na AWS
+[ ] Evoluir com code reviews e com profissionais mais experientes
+[ ] Concluir Ciência da Computação (dez/2027)
+<!-- ════════════════════════ 08 · CONTACT ════════════════════════ -->
+<img src="./assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/thiagohenriquedev">
+    <img src="https://img.shields.io/badge/LinkedIn-thiagohenriquedev-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0F1C&color=00D9FF" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/thiagohenriquebdev">
+    <img src="https://img.shields.io/badge/GitHub-thiagohenriquebdev-0A0F1C?style=for-the-badge&logo=github&logoColor=8B5CF6&labelColor=0A0F1C&color=8B5CF6" alt="GitHub" />
+  </a>
+  <a href="mailto:thiagohenriqueb.dev@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-thiagohenriqueb.dev%40gmail.com-0A0F1C?style=for-the-badge&logo=gmail&logoColor=39FF88&labelColor=0A0F1C&color=39FF88" alt="E-mail" />
+  </a>
+</p>
+<p align="center">
+  <sub><code>&gt; canal aberto para oportunidades de Estágio e Júnior em Back-end Java.</code></sub>
+</p>
+<!-- ═════════════════════════ FOOTER ═════════════════════════════ -->
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Building the future, one line of code at a time." />
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thiagohenriquebdev&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
