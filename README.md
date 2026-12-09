@@ -22,8 +22,8 @@
 </p>
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 <!-- ═══════════════════════ 01 · SOBRE MIM ═══════════════════════ -->
-<img src="./assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" />
-```yaml
+<p><img src="./assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" /></p>
+<pre>
 # ~/system/profile.yml ─────────────────────────────────── [ boot: ok ]
 user:          Thiago Henrique
 role:          Java Back-end Developer
@@ -35,10 +35,9 @@ architecture:  [ camadas, DDD (domain/application/infrastructure), SOLID, Clean 
 languages:     Português (nativo) · Inglês (intermediário B1, cursando)
 mindset:       aprendizado contínuo + projetos práticos
 status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
-```
-Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.
+<p>Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.</p>
 <!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
-<img src="./assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" />
+<p><img src="./assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,git,github,idea,postman&theme=dark&perline=9" alt="Tech icons" />
 </p>
@@ -88,23 +87,27 @@ Gosto de entender o domínio antes de escrever a primeira linha: separar regras 
   </tr>
 </table>
 <!-- ════════════════════ 03 · FEATURED PROJECTS ═════════════════ -->
-<img src="./assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" />
+<p><img src="./assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" /></p>
 <!-- PROJECT CARD ▸ Gestor de Barbearia -->
 <a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-">
   <img src="./assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
 </a>
-Fila por ordem de chegada (entrada, chamada do próximo, finalização) com horários de chegada, início e fim registrados via `java.time.Instant`
-Modelagem relacional de clientes, atendimentos, itens, produtos, serviços e categorias, com baixa de estoque ao incluir itens
-Finalização com forma de pagamento (Pix, cartão, dinheiro), relatório diário de vendas, dashboard semanal e exportação para planilha
-Bean Validation + tratamento global de exceções com `@ControllerAdvice`, retornando os status HTTP adequados
-Camadas `domain`, `application` e `infrastructure` (inspiradas em DDD), com DTOs separando regras de negócio da camada web
-Em implementação: autenticação e autorização com Spring Security e JWT
+<ul>
+  <li>Fila por ordem de chegada (entrada, chamada do próximo, finalização) com horários de chegada, início e fim registrados via <code>java.time.Instant</code></li>
+  <li>Modelagem relacional de clientes, atendimentos, itens, produtos, serviços e categorias, com baixa de estoque ao incluir itens</li>
+  <li>Finalização com forma de pagamento (Pix, cartão, dinheiro), relatório diário de vendas, dashboard semanal e exportação para planilha</li>
+  <li>Bean Validation + tratamento global de exceções com <code>@ControllerAdvice</code>, retornando os status HTTP adequados</li>
+  <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com DTOs separando regras de negócio da camada web</li>
+  <li><b>Em implementação:</b> autenticação e autorização com Spring Security e JWT</li>
+</ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
 <a href="https://github.com/thiagohenriquebdev?tab=repositories">
   <img src="./assets/project-loginsystem.svg" width="100%" alt="LoginSystem — em breve" />
 </a>
-Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo publicados.
+<ul>
+  <li>Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo publicados.</li>
+</ul>
 <!--
   PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
 
@@ -113,10 +116,12 @@ Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo pub
   <img src="./assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
 </a>
 
-- Destaque 1
-- Destaque 2
+<ul>
+  <li>Destaque 1</li>
+  <li>Destaque 2</li>
+</ul>
 <!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
-<img src="./assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" />
+<p><img src="./assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=thiagohenriquebdev&show_icons=true&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&icon_color=8B5CF6&text_color=E6EDF3&ring_color=00D9FF&include_all_commits=true&custom_title=SYSTEM%20STATS" alt="GitHub Stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thiagohenriquebdev&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&text_color=E6EDF3&custom_title=LANGUAGES" alt="Linguagens mais usadas" />
@@ -125,11 +130,11 @@ Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo pub
   <img src="https://streak-stats.demolab.com/?user=thiagohenriquebdev&locale=pt_BR&hide_border=true&border_radius=12&background=05070D&stroke=12203A&ring=8B5CF6&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=8B5CF6&dates=7D8AA5" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thiagohenriquebdev&bg_color=05070D&color=E6EDF3&title_color=00D9FF&line=00D9FF&point=8B5CF6&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=CONTRIBUTION%20ACTIVITY" alt="Gráfico de contribuições" />
+  <img width="100%" src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/output/contribution-snake.svg" alt="Gráfico de contribuições (snake)" />
 </p>
 <!-- ═══════════════════ 05 · CURRENTLY LEARNING ══════════════════ -->
-<img src="./assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" />
-```text
+<p><img src="./assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" /></p>
+<pre>
 PID   MODULE                                   STATUS
 ───   ──────────────────────────────────────   ─────────────
 101   Spring Security + JWT                    ▶ implementando
@@ -137,25 +142,28 @@ PID   MODULE                                   STATUS
 103   Docker                                   ▶ em estudo
 104   CI/CD                                    ▶ em estudo
 105   AWS — fundamentos de cloud               ▶ em estudo
-```
 <!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
-<img src="./assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" />
-Status	Formação	Instituição	Carga
-🟣 cursando	Bacharelado em Ciência da Computação — 6º semestre, conclusão prevista dez/2027	UNIP · São José do Rio Preto	—
-🔵 em andamento	Bootcamp CI&T – Java AI Copilot — Java, APIs REST, Spring Boot, CI/CD, GitHub Copilot e IA generativa	DIO	53 h
-🔵 em andamento	Formação AWS Cloud Foundations — EC2, redes, bancos de dados, armazenamento, segurança e DevOps na AWS	DIO	48 h
-🟢 concluído	Java POO + Projetos — POO, UML, JDBC, SQL, Spring Boot e JPA/Hibernate	Udemy	54 h
+<p><img src="./assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
+<table>
+  <tr><th>Status</th><th>Formação</th><th>Instituição</th><th>Carga</th></tr>
+  <tr><td align="center">🟣 cursando</td><td><b>Bacharelado em Ciência da Computação</b> — 6º semestre, conclusão prevista dez/2027</td><td>UNIP · São José do Rio Preto</td><td align="center">—</td></tr>
+  <tr><td align="center">🔵 em andamento</td><td><b>Bootcamp CI&amp;T – Java AI Copilot</b> — Java, APIs REST, Spring Boot, CI/CD, GitHub Copilot e IA generativa</td><td>DIO</td><td align="center">53 h</td></tr>
+  <tr><td align="center">🔵 em andamento</td><td><b>Formação AWS Cloud Foundations</b> — EC2, redes, bancos de dados, armazenamento, segurança e DevOps na AWS</td><td>DIO</td><td align="center">48 h</td></tr>
+  <tr><td align="center">🟢 concluído</td><td><b>Java POO + Projetos</b> — POO, UML, JDBC, SQL, Spring Boot e JPA/Hibernate</td><td>Udemy</td><td align="center">54 h</td></tr>
+</table>
 <!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
-<img src="./assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" />
-[ ] Conquistar a primeira vaga como Estagiário ou Desenvolvedor Júnior Back-end Java
-[ ] Cobrir meus projetos com testes automatizados (JUnit 5 e Mockito)
-[ ] Concluir a autenticação com Spring Security + JWT no Gestor de Barbearia
-[ ] Aplicar Docker e CI/CD nos meus projetos
-[ ] Fazer o deploy do Gestor de Barbearia na AWS
-[ ] Evoluir com code reviews e com profissionais mais experientes
-[ ] Concluir Ciência da Computação (dez/2027)
+<p><img src="./assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
+<ul>
+  <li>◻ Conquistar a primeira vaga como <b>Estagiário ou Desenvolvedor Júnior Back-end Java</b></li>
+  <li>◻ Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
+  <li>◻ Concluir a autenticação com <b>Spring Security + JWT</b> no Gestor de Barbearia</li>
+  <li>◻ Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
+  <li>◻ Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
+  <li>◻ Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
+  <li>◻ Concluir <b>Ciência da Computação</b> (dez/2027)</li>
+</ul>
 <!-- ════════════════════════ 08 · CONTACT ════════════════════════ -->
-<img src="./assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" />
+<p><img src="./assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" /></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/thiagohenriquedev">
     <img src="https://img.shields.io/badge/LinkedIn-thiagohenriquedev-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0F1C&color=00D9FF" alt="LinkedIn" />
