@@ -181,7 +181,7 @@ PID   MODULE                                   STATUS
 <!-- ═════════════════════════ FOOTER ═════════════════════════════ -->
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Building the future, one line of code at a time." />
+  <img src="./assets/footer.svg" width="100%" alt="Powered by Java, coffee, and clean architecture." />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thiagohenriquebdev&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
