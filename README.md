@@ -102,11 +102,13 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 </ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
-<a href="https://github.com/thiagohenriquebdev?tab=repositories">
-  <img src="./assets/project-loginsystem.svg" width="100%" alt="LoginSystem — em breve" />
+<a href="https://github.com/thiagohenriquebdev/sistemaLogin">
+  <img src="./assets/project-loginsystem.svg" width="100%" alt="LoginSystem — sistema de autenticação em desenvolvimento" />
 </a>
 <ul>
-  <li>Sistema de autenticação com Spring Boot. Os primeiros commits estão sendo publicados.</li>
+  <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/sistemaLogin">ver repositório</a></li>
+  <li>Estrutura inicial em camadas (<code>domain</code> / <code>application</code>) com a entidade <code>Usuario</code> e grupos de acesso em enum</li>
+  <li><b>Próximo passo:</b> criptografia de senha com <code>PasswordEncoder</code></li>
 </ul>
 <!--
   PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
