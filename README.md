@@ -8,7 +8,7 @@
   ╚══════════════════════════════════════════════════════════════════╝
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
+  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
 </p>
 <p align="center">
   <a href="https://github.com/thiagohenriquebdev">
@@ -20,9 +20,9 @@
   <img src="https://img.shields.io/badge/FOCO-EST%C3%81GIO_%7C_J%C3%9ANIOR-00D9FF?style=for-the-badge&labelColor=0A0F1C" alt="Estágio ou Júnior" />
   <img src="https://img.shields.io/badge/BASE-S%C3%83O_JOS%C3%89_DO_RIO_PRETO_SP-8B5CF6?style=for-the-badge&labelColor=0A0F1C" alt="São José do Rio Preto - SP" />
 </p>
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/divider.svg" width="100%" alt="" /></p>
 <!-- ═══════════════════════ 01 · SOBRE MIM ═══════════════════════ -->
-<p><img src="./assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" /></p>
 <pre>
 # ~/system/profile.yml ─────────────────────────────────── [ boot: ok ]
 user:          Thiago Henrique
@@ -30,14 +30,14 @@ role:          Java Back-end Developer
 education:     Ciência da Computação @ UNIP · 6º semestre · formatura dez/2027
 location:      São José do Rio Preto — SP, Brasil
 stack:         Java 25 · Spring Boot · Spring Data JPA · Hibernate · MySQL
-building:      APIs RESTful com validação, DTOs e tratamento global de exceções
-architecture:  [ camadas, DDD (domain/application/infrastructure), SOLID, Clean Arch ]
+building:      APIs REST com DTOs, regras no domínio e tratamento global de exceções
+architecture:  [ camadas inspiradas em DDD (domain/application/infrastructure), POO ]
 languages:     Português (nativo) · Inglês (intermediário B1, cursando)
 mindset:       aprendizado contínuo + projetos práticos
 status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
 <p>Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.</p>
 <!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
-<p><img src="./assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,git,github,idea,postman&theme=dark&perline=9" alt="Tech icons" />
 </p>
@@ -50,8 +50,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
       <img src="https://img.shields.io/badge/Spring_MVC-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring MVC" />
       <img src="https://img.shields.io/badge/Spring_Data_JPA-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring Data JPA" />
       <img src="https://img.shields.io/badge/Hibernate-0A0F1C?style=for-the-badge&logo=hibernate&logoColor=00D9FF" alt="Hibernate" />
-      <img src="https://img.shields.io/badge/%E2%97%86-Bean_Validation-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Bean Validation" />
-      <img src="https://img.shields.io/badge/%E2%97%86-JDBC-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="JDBC" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Exception_Handling-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Tratamento global de exceções" />
       <img src="https://img.shields.io/badge/%E2%97%86-APIs_RESTful-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="APIs RESTful" />
       <img src="https://img.shields.io/badge/%E2%97%86-HTTP_%2F_JSON-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="HTTP / JSON" />
     </td>
@@ -80,30 +79,28 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
     <td>
       <img src="https://img.shields.io/badge/%E2%97%86-Arquitetura_em_Camadas-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Arquitetura em camadas" />
       <img src="https://img.shields.io/badge/%E2%97%86-DDD-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="DDD" />
-      <img src="https://img.shields.io/badge/%E2%97%86-SOLID-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="SOLID" />
-      <img src="https://img.shields.io/badge/%E2%97%86-Clean_Architecture-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Clean Architecture" />
       <img src="https://img.shields.io/badge/%E2%97%86-Orienta%C3%A7%C3%A3o_a_Objetos-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Programação Orientada a Objetos" />
     </td>
   </tr>
 </table>
 <!-- ════════════════════ 03 · FEATURED PROJECTS ═════════════════ -->
-<p><img src="./assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" /></p>
 <!-- PROJECT CARD ▸ Gestor de Barbearia -->
 <a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-">
-  <img src="./assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
+  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
 </a>
 <ul>
-  <li>Fila por ordem de chegada (entrada, chamada do próximo, finalização) com horários de chegada, início e fim registrados via <code>java.time.Instant</code></li>
-  <li>Modelagem relacional de clientes, atendimentos, itens, produtos, serviços e categorias, com baixa de estoque ao incluir itens</li>
-  <li>Finalização com forma de pagamento (Pix, cartão, dinheiro), relatório diário de vendas, dashboard semanal e exportação para planilha</li>
-  <li>Bean Validation + tratamento global de exceções com <code>@ControllerAdvice</code>, retornando os status HTTP adequados</li>
-  <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com DTOs separando regras de negócio da camada web</li>
-  <li><b>Em implementação:</b> autenticação e autorização com Spring Security e JWT</li>
+  <li>Fila por ordem de chegada: o cadastro do cliente o coloca na fila, com endpoints para <b>chamar o próximo</b>, <b>consultar quem está em atendimento</b>, <b>cancelar</b> e <b>excluir</b></li>
+  <li>Status do atendimento e horários registrados com <code>java.time.Instant</code></li>
+  <li>Inclusão de produtos no atendimento com baixa de estoque validada no domínio</li>
+  <li>Tratamento global de exceções com <code>@RestControllerAdvice</code>: exceções de domínio, aplicação e banco convertidas em respostas 400, 404, 409 ou 500</li>
+  <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com casos de uso, DTOs e mappers separando as regras de negócio da camada web</li>
+  <li><b>Próximos passos:</b> finalização do atendimento com forma de pagamento, CRUD completo de produtos e categorias, Bean Validation e testes</li>
 </ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
 <a href="https://github.com/thiagohenriquebdev/sistemaLogin">
-  <img src="./assets/project-loginsystem.svg" width="100%" alt="LoginSystem — sistema de autenticação em desenvolvimento" />
+  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-loginsystem.svg" width="100%" alt="LoginSystem — sistema de autenticação em desenvolvimento" />
 </a>
 <ul>
   <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/sistemaLogin">ver repositório</a></li>
@@ -115,7 +112,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 
 <br />
 <a href="https://github.com/thiagohenriquebdev/NOME-DO-REPOSITORIO">
-  <img src="./assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
+  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
 </a>
 
 <ul>
@@ -123,7 +120,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li>Destaque 2</li>
 </ul>
 <!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
-<p><img src="./assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thiagohenriquebdev&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&text_color=E6EDF3&custom_title=LANGUAGES" alt="Linguagens mais usadas" />
 </p>
@@ -134,7 +131,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <img width="100%" src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/output/contribution-snake.svg" alt="Gráfico de contribuições (snake)" />
 </p>
 <!-- ═══════════════════ 05 · CURRENTLY LEARNING ══════════════════ -->
-<p><img src="./assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" /></p>
 <pre>
 PID   MODULE                                   STATUS
 ───   ──────────────────────────────────────   ─────────────
@@ -144,7 +141,7 @@ PID   MODULE                                   STATUS
 104   CI/CD                                    ▶ em estudo
 105   AWS — fundamentos de cloud               ▶ em estudo
 <!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
-<p><img src="./assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
 <table>
   <tr><th>Status</th><th>Formação</th><th>Instituição</th><th>Carga</th></tr>
   <tr><td align="center">🟣 cursando</td><td><b>Bacharelado em Ciência da Computação</b> — 6º semestre, conclusão prevista dez/2027</td><td>UNIP · São José do Rio Preto</td><td align="center">—</td></tr>
@@ -153,18 +150,18 @@ PID   MODULE                                   STATUS
   <tr><td align="center">🟢 concluído</td><td><b>Java POO + Projetos</b> — POO, UML, JDBC, SQL, Spring Boot e JPA/Hibernate</td><td>Udemy</td><td align="center">54 h</td></tr>
 </table>
 <!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
-<p><img src="./assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
 <ul>
   <li>◻ Conquistar a primeira vaga como <b>Estagiário ou Desenvolvedor Júnior Back-end Java</b></li>
   <li>◻ Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
-  <li>◻ Concluir a autenticação com <b>Spring Security + JWT</b> no Gestor de Barbearia</li>
+  <li>◻ Concluir a autenticação com <b>Spring Security + JWT</b> no <b>sistemaLogin</b></li>
   <li>◻ Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
   <li>◻ Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
   <li>◻ Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
   <li>◻ Concluir <b>Ciência da Computação</b> (dez/2027)</li>
 </ul>
 <!-- ════════════════════════ 08 · CONTACT ════════════════════════ -->
-<p><img src="./assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" /></p>
+<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" /></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/thiagohenriquedev">
     <img src="https://img.shields.io/badge/LinkedIn-thiagohenriquedev-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0F1C&color=00D9FF" alt="LinkedIn" />
@@ -180,9 +177,9 @@ PID   MODULE                                   STATUS
   <sub><code>&gt; canal aberto para oportunidades de Estágio e Júnior em Back-end Java.</code></sub>
 </p>
 <!-- ═════════════════════════ FOOTER ═════════════════════════════ -->
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/divider.svg" width="100%" alt="" /></p>
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Powered by Java, coffee, and clean architecture." />
+  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/footer.svg" width="100%" alt="Powered by Java, coffee, and clean architecture." />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thiagohenriquebdev&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
