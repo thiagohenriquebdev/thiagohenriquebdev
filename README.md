@@ -125,7 +125,6 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 <!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
 <p><img src="./assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=thiagohenriquebdev&show_icons=true&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&icon_color=8B5CF6&text_color=E6EDF3&ring_color=00D9FF&include_all_commits=true&custom_title=SYSTEM%20STATS" alt="GitHub Stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thiagohenriquebdev&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&text_color=E6EDF3&custom_title=LANGUAGES" alt="Linguagens mais usadas" />
 </p>
 <p align="center">
