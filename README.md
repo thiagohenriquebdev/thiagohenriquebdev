@@ -159,13 +159,12 @@ PID   MODULE                                   STATUS
 <!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
 <ul>
-  <li>◻ Conquistar a primeira vaga como <b>Estagiário ou Desenvolvedor Júnior Back-end Java</b></li>
-  <li>◻ Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
-  <li>◻ Concluir a autenticação com <b>Spring Security + JWT</b> no <b>sistemaLogin</b></li>
-  <li>◻ Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
-  <li>◻ Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
-  <li>◻ Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
-  <li>◻ Concluir <b>Ciência da Computação</b> (dez/2027)</li>
+  <li>Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
+  <li>Concluir a autenticação com <b>Spring Security + JWT</b> no <b>sistemaLogin</b></li>
+  <li>Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
+  <li>Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
+  <li>Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
+  <li>Concluir <b>Ciência da Computação</b> (dez/2027)</li>
 </ul>
 <!-- ════════════════════════ 08 · CONTACT ════════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" /></p>
