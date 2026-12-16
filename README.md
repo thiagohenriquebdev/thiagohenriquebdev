@@ -1,192 +1,266 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════════╗
-  ║  README DE PERFIL — Thiago Henrique · Java Back-end Developer    ║
-  ╠══════════════════════════════════════════════════════════════════╣
-  ║  Os SVGs ficam na pasta /assets do repositório thiagohenriquebdev ║
-  ║  Novo projeto: duplique assets/project-template.svg, edite os    ║
-  ║  textos e copie um bloco "PROJECT CARD" da seção 03.             ║
-  ╚══════════════════════════════════════════════════════════════════╝
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
-</p>
-<p align="center">
-  <a href="https://github.com/thiagohenriquebdev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&height=40&lines=Spring+Boot+%E2%80%A2+APIs+REST+%E2%80%A2+JPA%2FHibernate;Arquitetura+em+camadas+inspirada+em+DDD;C%C3%B3digo+limpo+%3E+c%C3%B3digo+esperto;Aberto+a+Est%C3%A1gio+e+Desenvolvedor+J%C3%BAnior" alt="Typing SVG" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-39FF88?style=for-the-badge&labelColor=0A0F1C" alt="Open to work" />
-  <img src="https://img.shields.io/badge/FOCO-EST%C3%81GIO_%7C_J%C3%9ANIOR-00D9FF?style=for-the-badge&labelColor=0A0F1C" alt="Estágio ou Júnior" />
-  <img src="https://img.shields.io/badge/BASE-S%C3%83O_JOS%C3%89_DO_RIO_PRETO_SP-8B5CF6?style=for-the-badge&labelColor=0A0F1C" alt="São José do Rio Preto - SP" />
-</p>
-<p align="center"><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/divider.svg" width="100%" alt="" /></p>
-<!-- ═══════════════════════ 01 · SOBRE MIM ═══════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-01.svg" width="100%" alt="01 / SYSTEM.PROFILE — sobre mim" /></p>
-<pre>
-# ~/system/profile.yml ─────────────────────────────────── [ boot: ok ]
-user:          Thiago Henrique
-role:          Java Back-end Developer
-education:     Ciência da Computação @ UNIP · 6º semestre · formatura dez/2027
-location:      São José do Rio Preto — SP, Brasil
-stack:         Java 25 · Spring Boot · Spring Data JPA · Hibernate · MySQL
-building:      APIs REST com DTOs, regras no domínio e tratamento global de exceções
-architecture:  [ camadas inspiradas em DDD (domain/application/infrastructure), POO ]
-languages:     Português (nativo) · Inglês (intermediário B1, cursando)
-mindset:       aprendizado contínuo + projetos práticos
-status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
-</pre>
+# 💈 Gestor de Barbearia — API REST
 
-<p>Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.</p>
-<!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,git,github,idea,postman&theme=dark&perline=9" alt="Tech icons" />
-</p>
-<table align="center">
-  <tr>
-    <td align="center" width="190"><code>⟨ BACK-END ⟩</code></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java_25-0A0F1C?style=for-the-badge&logo=openjdk&logoColor=00D9FF" alt="Java 25" />
-      <img src="https://img.shields.io/badge/Spring_Boot-0A0F1C?style=for-the-badge&logo=springboot&logoColor=00D9FF" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Spring_MVC-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring MVC" />
-      <img src="https://img.shields.io/badge/Spring_Data_JPA-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring Data JPA" />
-      <img src="https://img.shields.io/badge/Hibernate-0A0F1C?style=for-the-badge&logo=hibernate&logoColor=00D9FF" alt="Hibernate" />
-      <img src="https://img.shields.io/badge/%E2%97%86-Exception_Handling-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Tratamento global de exceções" />
-      <img src="https://img.shields.io/badge/%E2%97%86-APIs_RESTful-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="APIs RESTful" />
-      <img src="https://img.shields.io/badge/%E2%97%86-HTTP_%2F_JSON-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="HTTP / JSON" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><code>⟨ BANCO DE DADOS ⟩</code></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-0A0F1C?style=for-the-badge&logo=mysql&logoColor=8B5CF6" alt="MySQL" />
-      <img src="https://img.shields.io/badge/%E2%97%86-SQL-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="SQL" />
-      <img src="https://img.shields.io/badge/%E2%97%86-Modelagem_Relacional-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="Modelagem relacional" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><code>⟨ FERRAMENTAS ⟩</code></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-0A0F1C?style=for-the-badge&logo=git&logoColor=E6EDF3" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0A0F1C?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-0A0F1C?style=for-the-badge&logo=intellijidea&logoColor=E6EDF3" alt="IntelliJ IDEA" />
-      <img src="https://img.shields.io/badge/Maven-0A0F1C?style=for-the-badge&logo=apachemaven&logoColor=E6EDF3" alt="Maven" />
-      <img src="https://img.shields.io/badge/Postman-0A0F1C?style=for-the-badge&logo=postman&logoColor=E6EDF3" alt="Postman" />
-      <img src="https://img.shields.io/badge/Spring_Tool_Suite-0A0F1C?style=for-the-badge&logo=spring&logoColor=E6EDF3" alt="Spring Tool Suite" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><code>⟨ ARQUITETURA ⟩</code></td>
-    <td>
-      <img src="https://img.shields.io/badge/%E2%97%86-Arquitetura_em_Camadas-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Arquitetura em camadas" />
-      <img src="https://img.shields.io/badge/%E2%97%86-DDD-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="DDD" />
-      <img src="https://img.shields.io/badge/%E2%97%86-Orienta%C3%A7%C3%A3o_a_Objetos-0A0F1C?style=for-the-badge&labelColor=39FF88" alt="Programação Orientada a Objetos" />
-    </td>
-  </tr>
-</table>
-<!-- ════════════════════ 03 · FEATURED PROJECTS ═════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" /></p>
-<!-- PROJECT CARD ▸ Gestor de Barbearia -->
-<a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
-</a>
-<ul>
-  <li>Fila por ordem de chegada: o cadastro do cliente o coloca na fila, com endpoints para <b>chamar o próximo</b>, <b>consultar quem está em atendimento</b>, <b>cancelar</b> e <b>excluir</b></li>
-  <li>Status do atendimento e horários registrados com <code>java.time.Instant</code></li>
-  <li><b>CRUD completo</b> de produtos e categorias, e cadastro, consulta e alteração de clientes</li>
-  <li>Inclusão de produtos no atendimento com baixa de estoque validada no domínio</li>
-  <li>Tratamento global de exceções com <code>@RestControllerAdvice</code>: exceções de domínio, aplicação e banco convertidas em respostas 400, 404, 409 ou 500</li>
-  <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com casos de uso, DTOs e mappers separando as regras de negócio da camada web</li>
-  <li><b>Próximos passos:</b> concluir a finalização do atendimento com forma de pagamento (gravação dos itens), Bean Validation e testes</li>
-</ul>
-<br />
-<!-- PROJECT CARD ▸ LoginSystem -->
-<a href="https://github.com/thiagohenriquebdev/sistemaLogin">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-loginsystem.svg" width="100%" alt="LoginAuth — API de autenticação com Spring Security, em desenvolvimento" />
-</a>
-<ul>
-  <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/sistemaLogin">ver repositório</a></li>
-  <li><b>Login em JSON</b> em <code>/auth/login</code> com um filtro próprio que estende o <code>UsernamePasswordAuthenticationFilter</code></li>
-  <li>Usuários no <b>MySQL</b> com <code>UserDetails</code> e <code>UserDetailsService</code>, senha verificada com <b>BCrypt</b></li>
-  <li>Grupos de acesso (<code>ADM</code> / <code>DEVELOPER</code>) como autoridades, com <code>@EnableMethodSecurity</code> para restringir rotas</li>
-  <li><b>Próximos passos:</b> cadastro, logout e respostas 401/403 (fase 1, sessão) e depois a migração para <b>JWT</b> com refresh token em cookie (fase 2)</li>
-</ul>
-<!--
-  PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
+API REST para gerenciar a **fila de atendimento** de uma barbearia: clientes entram na fila por ordem de chegada, são chamados para o atendimento, podem consumir produtos e, ao final, o atendimento é finalizado com a forma de pagamento.
 
-<br />
-<a href="https://github.com/thiagohenriquebdev/NOME-DO-REPOSITORIO">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
-</a>
+O projeto é organizado em **camadas inspiradas em DDD** (`domain`, `application`, `infrastructure`): as regras de negócio ficam no domínio, sem dependência de framework, e o Spring, o JPA e o MySQL ficam na infraestrutura.
 
-<ul>
-  <li>Destaque 1</li>
-  <li>Destaque 2</li>
-</ul>
-<!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thiagohenriquebdev&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=05070D&title_color=00D9FF&text_color=E6EDF3&custom_title=LANGUAGES" alt="Linguagens mais usadas" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thiagohenriquebdev&locale=pt_BR&hide_border=true&border_radius=12&background=05070D&stroke=12203A&ring=8B5CF6&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=8B5CF6&dates=7D8AA5" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/output/contribution-snake.svg" alt="Gráfico de contribuições (snake)" />
-</p>
-<!-- ═══════════════════ 05 · CURRENTLY LEARNING ══════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-05.svg" width="100%" alt="05 / CURRENTLY LEARNING — em estudo agora" /></p>
-<pre>
-PID   MODULE                                   STATUS
-───   ──────────────────────────────────────   ─────────────
-101   Spring Security + JWT                    ▶ implementando
-102   Testes automatizados (JUnit 5, Mockito)  ▶ em estudo
-103   Docker                                   ▶ em estudo
-104   CI/CD                                    ▶ em estudo
-105   AWS — fundamentos de cloud               ▶ em estudo
-</pre>
+![Java](https://img.shields.io/badge/Java_25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-<!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
-<table>
-  <tr><th>Status</th><th>Formação</th><th>Instituição</th><th>Carga</th></tr>
-  <tr><td align="center">🟣 cursando</td><td><b>Bacharelado em Ciência da Computação</b> — 6º semestre, conclusão prevista dez/2027</td><td>UNIP · São José do Rio Preto</td><td align="center">—</td></tr>
-  <tr><td align="center">🔵 em andamento</td><td><b>Bootcamp CI&amp;T – Java AI Copilot</b> — Java, APIs REST, Spring Boot, CI/CD, GitHub Copilot e IA generativa</td><td>DIO</td><td align="center">53 h</td></tr>
-  <tr><td align="center">🔵 em andamento</td><td><b>Formação AWS Cloud Foundations</b> — EC2, redes, bancos de dados, armazenamento, segurança e DevOps na AWS</td><td>DIO</td><td align="center">48 h</td></tr>
-  <tr><td align="center">🟢 concluído</td><td><b>Java POO + Projetos</b> — POO, UML, JDBC, SQL, Spring Boot e JPA/Hibernate</td><td>Udemy</td><td align="center">54 h</td></tr>
-</table>
-<!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
-<ul>
-  <li>Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
-  <li>Concluir a autenticação com <b>Spring Security + JWT</b> no <b>sistemaLogin</b></li>
-  <li>Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
-  <li>Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
-  <li>Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
-  <li>Concluir <b>Ciência da Computação</b> (dez/2027)</li>
-</ul>
-<!-- ════════════════════════ 08 · CONTACT ════════════════════════ -->
-<p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-08.svg" width="100%" alt="08 / CONTACT — canais de comunicação" /></p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/thiagohenriquedev">
-    <img src="https://img.shields.io/badge/LinkedIn-thiagohenriquedev-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0F1C&color=00D9FF" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/thiagohenriquebdev">
-    <img src="https://img.shields.io/badge/GitHub-thiagohenriquebdev-0A0F1C?style=for-the-badge&logo=github&logoColor=8B5CF6&labelColor=0A0F1C&color=8B5CF6" alt="GitHub" />
-  </a>
-  <a href="mailto:thiagohenriqueb.dev@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-thiagohenriqueb.dev%40gmail.com-0A0F1C?style=for-the-badge&logo=gmail&logoColor=39FF88&labelColor=0A0F1C&color=39FF88" alt="E-mail" />
-  </a>
-</p>
-<p align="center">
-  <sub><code>&gt; canal aberto para oportunidades de Estágio e Júnior em Back-end Java.</code></sub>
-</p>
-<!-- ═════════════════════════ FOOTER ═════════════════════════════ -->
-<p align="center"><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/divider.svg" width="100%" alt="" /></p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/footer.svg" width="100%" alt="Powered by Java, coffee, and clean architecture." />
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thiagohenriquebdev&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+> 🚧 **Em desenvolvimento** — veja os [próximos passos](#-próximos-passos).
+
+---
+
+## 📌 Funcionalidades
+
+- **Fila por ordem de chegada:** ao cadastrar o cliente, ele entra automaticamente na fila.
+- **Chamar o próximo:** o primeiro da fila passa para `ATENDIMENTO_EM_ANDAMENTO`, com o horário de início registrado.
+- **Consultar o atendimento atual** e os **cancelados**, **cancelar** quem ainda está na fila e **excluir** atendimentos.
+- **Adicionar produtos ao atendimento** com baixa de estoque validada no domínio.
+- **Finalizar o atendimento** informando a forma de pagamento (`DINHEIRO`, `CARTAO` ou `PIX`): o valor total é somado a partir dos itens consumidos, e o pagamento é registrado como `PAGO`.
+- **Resposta do atendimento com os itens**, o subtotal de cada produto e o valor total.
+- **CRUD completo** de produtos e categorias, e cadastro, consulta e alteração de clientes.
+- **Tratamento global de exceções** com `@RestControllerAdvice`, convertendo cada tipo de erro no status HTTP adequado e devolvendo sempre o mesmo JSON de erro (`dataHora`, `status`, `erro`, `mensagem`, `caminho`).
+
+---
+
+## 🧱 Arquitetura
+
+```
+HTTP Request → Controller → Use Case → Domain → Repository → MySQL
+               (web)        (application) (regras)  (interface no domínio,
+                                                     implementação JPA)
+```
+
+```
+src/main/java/com/barbearia
+├── domain                  # Regras de negócio — sem Spring, sem JPA
+│   ├── model               # Atendimento, Cliente, Produto, Categoria, Pagamento
+│   ├── enums               # StatusAtendimento, StatusPagamento, FormaPagamento
+│   ├── exception           # DomainException
+│   └── repository          # Interfaces de repositório
+├── application             # Orquestração dos casos de uso
+│   ├── usecase             # Um caso de uso por classe (ChamarProximo, FinalizarAtendimento...)
+│   ├── dto                 # Records de request e response
+│   └── exception           # ApplicationException
+└── infrastructure          # Detalhes técnicos
+    ├── entity              # Entidades JPA
+    ├── mapper              # Conversão domínio ↔ entidade
+    ├── repository          # Implementações dos repositórios com Spring Data JPA
+    ├── exception           # InfrastructureException
+    └── web
+        ├── http            # Controllers REST
+        └── exception       # GlobalExceptionHandler
+```
+
+**Decisões principais**
+
+- O **modelo de domínio é separado das entidades JPA**. Os mappers convertem um no outro, então as regras não dependem do banco.
+- Os **itens do atendimento** (`ItemAtendimento`) têm identidade própria e são mapeados como `@OneToMany` com `cascade` e `orphanRemoval` a partir do `Atendimento`.
+- As **transições de estado ficam na própria entidade**. Exemplo: `Atendimento.iniciarAtendimento()` só aceita clientes com status `AGUARDANDO_FILA`, e `Produto.baixarEstoque()` impede estoque negativo.
+- Cada camada tem a **sua própria exceção**, e o handler global decide o status HTTP.
+
+---
+
+## 🔗 Endpoints
+
+### Clientes e fila — `/cliente`, `/atendimento`
+
+| Método | Rota | Descrição |
+|---|---|---|
+| `POST` | `/cliente` | Cadastra o cliente e o coloca na fila |
+| `GET` | `/cliente` | Lista os clientes |
+| `GET` | `/cliente/{id}` | Busca um cliente |
+| `PUT` | `/cliente/{id}` | Altera o nome do cliente |
+| `GET` | `/atendimento` | Lista os atendimentos |
+| `GET` | `/atendimento/atual` | Retorna o cliente em atendimento |
+| `GET` | `/atendimento/cancelados` | Lista os atendimentos cancelados |
+| `PUT` | `/atendimento/chamar-proximo` | Chama o próximo da fila |
+| `PUT` | `/atendimento/{id}/adiciona-produto` | Adiciona um produto ao atendimento e baixa o estoque |
+| `PUT` | `/atendimento/{id}/cancelar` | Cancela um atendimento que ainda está na fila |
+| `DELETE` | `/atendimento/{id}` | Exclui um atendimento |
+
+### Finalização — `/atendimento/finalizar`
+
+| Método | Rota | Descrição |
+|---|---|---|
+| `POST` | `/atendimento/finalizar` | Finaliza o atendimento em andamento, soma o valor dos itens e registra o pagamento (`201 Created`) |
+
+### Produtos — `/produto`
+
+| Método | Rota | Descrição |
+|---|---|---|
+| `GET` | `/produto` | Lista os produtos |
+| `GET` | `/produto/{id}` | Busca um produto |
+| `POST` | `/produto` | Cadastra um produto |
+| `PUT` | `/produto/{id}` | Altera um produto |
+| `DELETE` | `/produto/{id}` | Exclui um produto |
+
+### Categorias — `/categoria`
+
+| Método | Rota | Descrição |
+|---|---|---|
+| `GET` | `/categoria` | Lista as categorias |
+| `GET` | `/categoria/{id}` | Busca uma categoria |
+| `POST` | `/categoria` | Cadastra uma categoria |
+| `PUT` | `/categoria/{id}` | Altera uma categoria |
+| `DELETE` | `/categoria/{id}` | Exclui uma categoria |
+
+---
+
+## 📨 Exemplos
+
+**Cadastrar cliente (entra na fila)** — `POST /cliente`
+
+```json
+{ "nome": "João" }
+```
+
+**Cadastrar produto** — `POST /produto`
+
+```json
+{
+  "nome": "Pomada modeladora",
+  "valor": 35.0,
+  "quantidade": 10,
+  "categoriaId": "3f2a9c1e-5b7d-4e8a-9c21-7d4e5f6a8b90"
+}
+```
+
+**Adicionar produto ao atendimento** — `PUT /atendimento/{id}/adiciona-produto`
+
+```json
+{ "produtoId": "8b1d2c3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e", "quantidade": 1 }
+```
+
+**Chamar o próximo** — `PUT /atendimento/chamar-proximo` → `200 OK`
+
+```json
+{
+  "id": "c7e1f0a2-3b4c-4d5e-8f9a-0b1c2d3e4f5a",
+  "nomeCliente": "João",
+  "dataChegada": "12/12/2026 14:02:11",
+  "inicioAtendimento": "12/12/2026 14:20:45",
+  "terminioAtendimento": null,
+  "status": "ATENDIMENTO_EM_ANDAMENTO",
+  "itens": [],
+  "valorTotal": 0.0
+}
+```
+
+**Consultar o atendimento com os itens** — `GET /atendimento/atual` → `200 OK`
+
+```json
+{
+  "id": "c7e1f0a2-3b4c-4d5e-8f9a-0b1c2d3e4f5a",
+  "nomeCliente": "João",
+  "dataChegada": "12/12/2026 14:02:11",
+  "inicioAtendimento": "12/12/2026 14:20:45",
+  "terminioAtendimento": null,
+  "status": "ATENDIMENTO_EM_ANDAMENTO",
+  "itens": [
+    {
+      "produtoId": "8b1d2c3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e",
+      "quantidade": 2,
+      "valorUnitario": 35.0,
+      "subTotal": 70.0
+    }
+  ],
+  "valorTotal": 70.0
+}
+```
+
+**Finalizar com pagamento** — `POST /atendimento/finalizar`
+
+```json
+{ "formaPagamento": "PIX" }
+```
+
+Resposta → `201 Created`
+
+```json
+{
+  "atendimento": "c7e1f0a2-3b4c-4d5e-8f9a-0b1c2d3e4f5a",
+  "nomeCliente": "João",
+  "dataChegada": "12/12/2026 14:02:11",
+  "inicioAtendimento": "12/12/2026 14:20:45",
+  "terminioAtendimento": "12/12/2026 14:51:03",
+  "statusPagamento": "PAGO",
+  "formaPagamento": "PIX",
+  "valorTotal": 70.0
+}
+```
+
+> Os IDs e horários acima são apenas exemplos.
+
+---
+
+## ⚠️ Tratamento de erros
+
+| Exceção | Status | Quando acontece |
+|---|---|---|
+| `DomainException` | `400 Bad Request` | Regra de negócio violada (ex.: chamar quem não está na fila, estoque insuficiente) |
+| `ApplicationException` | `404 Not Found` | Recurso não encontrado (ex.: produto ou atendimento inexistente) |
+| `InfrastructureException` | `404 Not Found` | Falha ao localizar o registro no banco |
+| `DataIntegrityViolationException` | `409 Conflict` | Conflito no banco (ex.: excluir uma categoria que tem produtos) |
+| `Exception` | `500 Internal Server Error` | Erro inesperado (retorna uma mensagem genérica) |
+
+Todos os erros voltam no **mesmo formato JSON** (`ErroResponse`), montado por um único método do `GlobalExceptionHandler`:
+
+```json
+{
+  "dataHora": "16/12/2026 11:53:44",
+  "status": 400,
+  "erro": "Bad Request",
+  "mensagem": "So e Possivel Chamar Cliente que esta na Fila!",
+  "caminho": "/atendimento/chamar-proximo"
+}
+```
+
+Nos erros `409` e `500`, a mensagem é genérica, para não expor detalhes internos do banco ou do servidor.
+
+---
+
+## ▶️ Como rodar
+
+**Pré-requisitos:** Java 25 e MySQL rodando na porta `3307` com um banco chamado `barbearia`.
+
+```bash
+# 1. Clone o repositório
+git clone https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-.git
+cd BarbeariaAPI-Arquitetura-DDD-
+
+# 2. Ajuste usuário e senha do MySQL em src/main/resources/application.properties
+
+# 3. Rode a aplicação
+./mvnw spring-boot:run        # Linux/Mac
+mvnw.cmd spring-boot:run      # Windows
+```
+
+A API sobe em `http://localhost:8080`. As tabelas são criadas automaticamente (`ddl-auto=update`). Para testar, use o Postman ou o Insomnia com os exemplos acima.
+
+---
+
+## 🗺️ Próximos passos
+
+- [x] Mapear o relacionamento `Atendimento` → `ItemAtendimento` (`@OneToMany` / `@ManyToOne`)
+- [x] Gravar os itens do atendimento ao salvar
+- [x] Somar o valor total dos itens na finalização com pagamento
+- [ ] Bean Validation nos requests (`@Valid`, `@NotBlank`, `@Positive`)
+- [x] Respostas de erro em JSON padronizado (`ErroResponse`)
+- [ ] `201 Created` nos demais endpoints de cadastro (a finalização já responde `201`)
+- [ ] Testes unitários com JUnit 5 e Mockito
+- [ ] `docker-compose` com o MySQL
+
+---
+
+## 👨‍💻 Autor
+
+**Thiago Henrique** — estudante de Ciência da Computação (UNIP), focado em Back-end Java.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagohenriquedev)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thiagohenriquebdev)
