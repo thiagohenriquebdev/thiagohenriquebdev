@@ -30,7 +30,7 @@ role:          Java Back-end Developer
 education:     Ciência da Computação @ UNIP · 6º semestre · formatura dez/2027
 location:      São José do Rio Preto — SP, Brasil
 stack:         Java 25 · Spring Boot · Spring Data JPA · Hibernate · MySQL
-building:      APIs REST com DTOs, regras no domínio e tratamento global de exceções
+building:      APIs REST com DTOs, Bean Validation, regras no domínio e testes com JUnit 5
 architecture:  [ camadas inspiradas em DDD (domain/application/infrastructure), POO ]
 languages:     Português (nativo) · Inglês (intermediário B1, cursando)
 mindset:       aprendizado contínuo + projetos práticos
@@ -52,6 +52,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
       <img src="https://img.shields.io/badge/Spring_MVC-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring MVC" />
       <img src="https://img.shields.io/badge/Spring_Data_JPA-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring Data JPA" />
       <img src="https://img.shields.io/badge/Hibernate-0A0F1C?style=for-the-badge&logo=hibernate&logoColor=00D9FF" alt="Hibernate" />
+      <img src="https://img.shields.io/badge/%E2%97%86-Bean_Validation-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Bean Validation" />
       <img src="https://img.shields.io/badge/%E2%97%86-Exception_Handling-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Tratamento global de exceções" />
       <img src="https://img.shields.io/badge/%E2%97%86-APIs_RESTful-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="APIs RESTful" />
       <img src="https://img.shields.io/badge/%E2%97%86-HTTP_%2F_JSON-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="HTTP / JSON" />
@@ -61,6 +62,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
     <td align="center"><code>⟨ BANCO DE DADOS ⟩</code></td>
     <td>
       <img src="https://img.shields.io/badge/MySQL-0A0F1C?style=for-the-badge&logo=mysql&logoColor=8B5CF6" alt="MySQL" />
+      <img src="https://img.shields.io/badge/H2_Database-0A0F1C?style=for-the-badge&logoColor=8B5CF6" alt="H2 Database" />
       <img src="https://img.shields.io/badge/%E2%97%86-SQL-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="SQL" />
       <img src="https://img.shields.io/badge/%E2%97%86-Modelagem_Relacional-0A0F1C?style=for-the-badge&labelColor=8B5CF6" alt="Modelagem relacional" />
     </td>
@@ -73,6 +75,8 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
       <img src="https://img.shields.io/badge/IntelliJ_IDEA-0A0F1C?style=for-the-badge&logo=intellijidea&logoColor=E6EDF3" alt="IntelliJ IDEA" />
       <img src="https://img.shields.io/badge/Maven-0A0F1C?style=for-the-badge&logo=apachemaven&logoColor=E6EDF3" alt="Maven" />
       <img src="https://img.shields.io/badge/Postman-0A0F1C?style=for-the-badge&logo=postman&logoColor=E6EDF3" alt="Postman" />
+      <img src="https://img.shields.io/badge/Swagger-0A0F1C?style=for-the-badge&logo=swagger&logoColor=E6EDF3" alt="Swagger" />
+      <img src="https://img.shields.io/badge/JUnit_5-0A0F1C?style=for-the-badge&logo=junit5&logoColor=E6EDF3" alt="JUnit 5" />
       <img src="https://img.shields.io/badge/Spring_Tool_Suite-0A0F1C?style=for-the-badge&logo=spring&logoColor=E6EDF3" alt="Spring Tool Suite" />
     </td>
   </tr>
@@ -88,25 +92,27 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 <!-- ════════════════════ 03 · FEATURED PROJECTS ═════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-03.svg" width="100%" alt="03 / FEATURED PROJECTS — projetos em destaque" /></p>
 <!-- PROJECT CARD ▸ Gestor de Barbearia -->
-<a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD-">
+<a href="https://github.com/thiagohenriquebdev/BarbeariaAPI-Arquitetura-DDD">
   <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-barbearia.svg" width="100%" alt="Gestor de Barbearia — API REST" />
 </a>
 <ul>
   <li>Fila por ordem de chegada: o cadastro do cliente o coloca na fila, com endpoints para <b>chamar o próximo</b>, <b>consultar quem está em atendimento</b>, <b>cancelar</b> e <b>excluir</b></li>
   <li>Status do atendimento e horários registrados com <code>java.time.Instant</code></li>
   <li><b>CRUD completo</b> de produtos e categorias, e cadastro, consulta e alteração de clientes</li>
-  <li>Inclusão de produtos no atendimento com baixa de estoque e <b>finalização com forma de pagamento</b> (dinheiro, cartão ou Pix), somando o valor total dos itens</li>
+  <li>Inclusão e <b>remoção de produtos no atendimento</b> com baixa e devolução de estoque, e <b>finalização com forma de pagamento</b> (dinheiro, cartão ou Pix), somando o valor total dos itens</li>
+  <li><b>Bean Validation</b> nos requests (<code>@Valid</code>, <code>@NotBlank</code>, <code>@Positive</code>) e status HTTP corretos: <code>201 Created</code> nos cadastros, <code>204 No Content</code> nas exclusões</li>
   <li>Tratamento global de exceções com <code>@RestControllerAdvice</code>: exceções de domínio, aplicação e banco convertidas em 400, 404, 409 ou 500, sempre no mesmo JSON de erro</li>
   <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com casos de uso, DTOs e mappers separando as regras de negócio da camada web</li>
-  <li><b>Próximos passos:</b> Bean Validation, testes com JUnit 5 e Mockito e <code>201 Created</code> nos cadastros</li>
+  <li><b>Testes com JUnit 5</b> nas regras de domínio e nos repositórios (<code>@DataJpaTest</code> com H2 em memória) e documentação dos endpoints com <b>Swagger</b></li>
+  <li><b>Próximos passos:</b> testes dos casos de uso com Mockito, <code>docker-compose</code> com o MySQL e deploy na AWS</li>
 </ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
-<a href="https://github.com/thiagohenriquebdev/sistemaLogin">
+<a href="https://github.com/thiagohenriquebdev/LoginAuth">
   <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-loginsystem.svg" width="100%" alt="LoginAuth — API de autenticação com Spring Security, em desenvolvimento" />
 </a>
 <ul>
-  <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/sistemaLogin">ver repositório</a></li>
+  <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/LoginAuth">ver repositório</a></li>
   <li><b>Login em JSON</b> em <code>/auth/login</code> com um filtro próprio que estende o <code>UsernamePasswordAuthenticationFilter</code></li>
   <li>Usuários no <b>MySQL</b> com <code>UserDetails</code> e <code>UserDetailsService</code>, senha verificada com <b>BCrypt</b></li>
   <li>Grupos de acesso (<code>ADM</code> / <code>DEVELOPER</code>) como autoridades, com <code>@EnableMethodSecurity</code> para restringir rotas</li>
@@ -141,7 +147,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 PID   MODULE                                   STATUS
 ───   ──────────────────────────────────────   ─────────────
 101   Spring Security + JWT                    ▶ implementando
-102   Testes automatizados (JUnit 5, Mockito)  ▶ em estudo
+102   Testes automatizados (JUnit 5, Mockito)  ▶ aplicando
 103   Docker                                   ▶ em estudo
 104   CI/CD                                    ▶ em estudo
 105   AWS — fundamentos de cloud               ▶ em estudo
@@ -159,8 +165,8 @@ PID   MODULE                                   STATUS
 <!-- ═════════════════════ 07 · FUTURE GOALS ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-07.svg" width="100%" alt="07 / FUTURE GOALS — próximos objetivos" /></p>
 <ul>
-  <li>Cobrir meus projetos com <b>testes automatizados</b> (JUnit 5 e Mockito)</li>
-  <li>Concluir a autenticação com <b>Spring Security + JWT</b> no <b>sistemaLogin</b></li>
+  <li>Ampliar os <b>testes automatizados</b> dos meus projetos (Mockito nos casos de uso e MockMvc nos controllers)</li>
+  <li>Concluir a autenticação com <b>Spring Security + JWT</b> no <b>LoginAuth</b></li>
   <li>Aplicar <b>Docker</b> e <b>CI/CD</b> nos meus projetos</li>
   <li>Fazer o deploy do <b>Gestor de Barbearia</b> na <b>AWS</b></li>
   <li>Evoluir com <b>code reviews</b> e com profissionais mais experientes</li>
