@@ -116,7 +116,8 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li><b>Login em JSON</b> em <code>/auth/login</code> com um filtro próprio que estende o <code>UsernamePasswordAuthenticationFilter</code></li>
   <li>Usuários no <b>MySQL</b> com <code>UserDetails</code> e <code>UserDetailsService</code>, senha verificada com <b>BCrypt</b></li>
   <li>Grupos de acesso (<code>ADM</code> / <code>DEVELOPER</code>) como autoridades, com <code>@EnableMethodSecurity</code> para restringir rotas</li>
-  <li><b>Próximos passos:</b> cadastro, logout e respostas 401/403 (fase 1, sessão) e depois a migração para <b>JWT</b> com refresh token em cookie (fase 2)</li>
+  <li><b>Cadastro de usuário</b> com Bean Validation e senha salva com hash, em camadas inspiradas em DDD (casos de uso, mapper e domínio separado do JPA)</li>
+  <li><b>Próximos passos:</b> logout e respostas 401/403 em JSON (fase 1, sessão) e depois a migração para <b>JWT</b> com refresh token em cookie (fase 2)</li>
 </ul>
 <!--
   PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
@@ -146,7 +147,7 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 <pre>
 PID   MODULE                                   STATUS
 ───   ──────────────────────────────────────   ─────────────
-101   Spring Security + JWT                    ▶ implementando
+101   Spring Security (sessão → JWT)           ▶ implementando
 102   Testes automatizados (JUnit 5, Mockito)  ▶ aplicando
 103   Docker                                   ▶ em estudo
 104   CI/CD                                    ▶ em estudo
