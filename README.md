@@ -1,11 +1,3 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════════╗
-  ║  README DE PERFIL — Thiago Henrique · Java Back-end Developer    ║
-  ╠══════════════════════════════════════════════════════════════════╣
-  ║  Os SVGs ficam na pasta /assets do repositório thiagohenriquebdev ║
-  ║  Novo projeto: duplique assets/project-template.svg, edite os    ║
-  ║  textos e copie um bloco "PROJECT CARD" da seção 03.             ║
-  ╚══════════════════════════════════════════════════════════════════╝
 <p align="center">
   <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
 </p>
@@ -35,6 +27,7 @@ languages:     Português (nativo) · Inglês (intermediário B1, cursando)
 mindset:       aprendizado contínuo + projetos práticos
 status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
 </pre>
+
 <p>Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.</p>
 <!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
@@ -119,16 +112,6 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li><b>Cadastro de usuário</b> com Bean Validation e senha salva com hash, em camadas inspiradas em DDD (casos de uso, mapper e domínio separado do JPA)</li>
   <li><b>Próximos passos:</b> respostas 401/403 em JSON, testes automatizados e <b>refresh token</b> em cookie com logout</li>
 </ul>
-<!--
-  PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
-<br />
-<a href="https://github.com/thiagohenriquebdev/NOME-DO-REPOSITORIO">
-  <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
-</a>
-<ul>
-  <li>Destaque 1</li>
-  <li>Destaque 2</li>
-</ul>
 <!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-04.svg" width="100%" alt="04 / TELEMETRY — estatísticas do github" /></p>
 <p align="center">
@@ -151,6 +134,7 @@ PID   MODULE                                   STATUS
 104   CI/CD                                    ▶ em estudo
 105   AWS — fundamentos de cloud               ▶ em estudo
 </pre>
+
 <!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
 <table>
