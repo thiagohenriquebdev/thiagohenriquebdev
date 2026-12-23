@@ -6,7 +6,6 @@
   ║  Novo projeto: duplique assets/project-template.svg, edite os    ║
   ║  textos e copie um bloco "PROJECT CARD" da seção 03.             ║
   ╚══════════════════════════════════════════════════════════════════╝
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/header.svg" width="100%" alt="Thiago Henrique — Java Back-end Developer" />
 </p>
@@ -36,7 +35,6 @@ languages:     Português (nativo) · Inglês (intermediário B1, cursando)
 mindset:       aprendizado contínuo + projetos práticos
 status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end Java
 </pre>
-
 <p>Gosto de entender o domínio antes de escrever a primeira linha: separar regras de negócio da infraestrutura, modelar entidades com responsabilidade clara e expor tudo isso em APIs simples de consumir.</p>
 <!-- ═══════════════════════ 02 · TECH STACK ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-02.svg" width="100%" alt="02 / TECH STACK — arsenal tecnológico" /></p>
@@ -53,6 +51,8 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
       <img src="https://img.shields.io/badge/Spring_Data_JPA-0A0F1C?style=for-the-badge&logo=spring&logoColor=00D9FF" alt="Spring Data JPA" />
       <img src="https://img.shields.io/badge/Hibernate-0A0F1C?style=for-the-badge&logo=hibernate&logoColor=00D9FF" alt="Hibernate" />
       <img src="https://img.shields.io/badge/%E2%97%86-Bean_Validation-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Bean Validation" />
+      <img src="https://img.shields.io/badge/Spring_Security-0A0F1C?style=for-the-badge&logo=springsecurity&logoColor=00D9FF" alt="Spring Security" />
+      <img src="https://img.shields.io/badge/JWT-0A0F1C?style=for-the-badge&logo=jsonwebtokens&logoColor=00D9FF" alt="JWT" />
       <img src="https://img.shields.io/badge/%E2%97%86-Exception_Handling-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="Tratamento global de exceções" />
       <img src="https://img.shields.io/badge/%E2%97%86-APIs_RESTful-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="APIs RESTful" />
       <img src="https://img.shields.io/badge/%E2%97%86-HTTP_%2F_JSON-0A0F1C?style=for-the-badge&labelColor=00D9FF" alt="HTTP / JSON" />
@@ -99,12 +99,12 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li>Fila por ordem de chegada: o cadastro do cliente o coloca na fila, com endpoints para <b>chamar o próximo</b>, <b>consultar quem está em atendimento</b>, <b>cancelar</b> e <b>excluir</b></li>
   <li>Status do atendimento e horários registrados com <code>java.time.Instant</code></li>
   <li><b>CRUD completo</b> de produtos e categorias, e cadastro, consulta e alteração de clientes</li>
-  <li>Inclusão e <b>remoção de produtos no atendimento</b> com baixa e devolução de estoque, e <b>finalização com forma de pagamento</b> (dinheiro, cartão ou Pix), somando o valor total dos itens</li>
+  <li>Inclusão e <b>remoção de produtos no atendimento</b> com baixa e devolução de estoque, e <b>finalização com forma de pagamento</b> (dinheiro, cartão ou Pix), somando o valor total dos itens com <code>BigDecimal</code></li>
   <li><b>Bean Validation</b> nos requests (<code>@Valid</code>, <code>@NotBlank</code>, <code>@Positive</code>) e status HTTP corretos: <code>201 Created</code> nos cadastros, <code>204 No Content</code> nas exclusões</li>
   <li>Tratamento global de exceções com <code>@RestControllerAdvice</code>: exceções de domínio, aplicação e banco convertidas em 400, 404, 409 ou 500, sempre no mesmo JSON de erro</li>
   <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com casos de uso, DTOs e mappers separando as regras de negócio da camada web</li>
-  <li><b>Testes com JUnit 5</b> nas regras de domínio e nos repositórios (<code>@DataJpaTest</code> com H2 em memória) e documentação dos endpoints com <b>Swagger</b></li>
-  <li><b>Próximos passos:</b> testes dos casos de uso com Mockito, <code>docker-compose</code> com o MySQL e deploy na AWS</li>
+  <li><b>Testes com JUnit 5</b> nas regras de domínio, nos repositórios (<code>@DataJpaTest</code> com H2 em memória) e nos cadastros com <b>Mockito</b>, e documentação dos endpoints com <b>Swagger</b></li>
+  <li><b>Próximos passos:</b> testes do fluxo de atendimento e finalização, <code>docker-compose</code> com o MySQL e deploy na AWS</li>
 </ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
@@ -113,20 +113,18 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 </a>
 <ul>
   <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/LoginAuth">ver repositório</a></li>
-  <li><b>Login em JSON</b> em <code>/auth/login</code> com um filtro próprio que estende o <code>UsernamePasswordAuthenticationFilter</code></li>
+  <li><b>Login com JWT</b> em <code>/auth/login</code>: token assinado com validade, conferido a cada requisição por um filtro próprio, em uma API <b>stateless</b></li>
   <li>Usuários no <b>MySQL</b> com <code>UserDetails</code> e <code>UserDetailsService</code>, senha verificada com <b>BCrypt</b></li>
-  <li>Grupos de acesso (<code>ADM</code> / <code>DEVELOPER</code>) como autoridades, com <code>@EnableMethodSecurity</code> para restringir rotas</li>
+  <li>Perfis de acesso (<code>ADMIN</code> / <code>DEVELOPER</code> / <code>USER</code>) com rotas restritas por <code>@PreAuthorize</code></li>
   <li><b>Cadastro de usuário</b> com Bean Validation e senha salva com hash, em camadas inspiradas em DDD (casos de uso, mapper e domínio separado do JPA)</li>
-  <li><b>Próximos passos:</b> logout e respostas 401/403 em JSON (fase 1, sessão) e depois a migração para <b>JWT</b> com refresh token em cookie (fase 2)</li>
+  <li><b>Próximos passos:</b> respostas 401/403 em JSON, testes automatizados e <b>refresh token</b> em cookie com logout</li>
 </ul>
 <!--
   PROJECT CARD ▸ TEMPLATE (descomente e edite para adicionar um novo projeto)
-
 <br />
 <a href="https://github.com/thiagohenriquebdev/NOME-DO-REPOSITORIO">
   <img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/project-novo.svg" width="100%" alt="Nome do Projeto" />
 </a>
-
 <ul>
   <li>Destaque 1</li>
   <li>Destaque 2</li>
@@ -147,13 +145,12 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
 <pre>
 PID   MODULE                                   STATUS
 ───   ──────────────────────────────────────   ─────────────
-101   Spring Security (sessão → JWT)           ▶ implementando
+101   Spring Security + JWT                    ▶ implementando
 102   Testes automatizados (JUnit 5, Mockito)  ▶ aplicando
 103   Docker                                   ▶ em estudo
 104   CI/CD                                    ▶ em estudo
 105   AWS — fundamentos de cloud               ▶ em estudo
 </pre>
-
 <!-- ═════════════════════ 06 · TRAINING LOG ══════════════════════ -->
 <p><img src="https://raw.githubusercontent.com/thiagohenriquebdev/thiagohenriquebdev/main/assets/section-06.svg" width="100%" alt="06 / TRAINING LOG — formação e cursos" /></p>
 <table>
