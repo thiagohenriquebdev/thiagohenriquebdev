@@ -96,8 +96,8 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li><b>Bean Validation</b> nos requests (<code>@Valid</code>, <code>@NotBlank</code>, <code>@Positive</code>) e status HTTP corretos: <code>201 Created</code> nos cadastros, <code>204 No Content</code> nas exclusões</li>
   <li>Tratamento global de exceções com <code>@RestControllerAdvice</code>: exceções de domínio, aplicação e banco convertidas em 400, 404, 409 ou 500, sempre no mesmo JSON de erro</li>
   <li>Camadas <code>domain</code>, <code>application</code> e <code>infrastructure</code> (inspiradas em DDD), com casos de uso, DTOs e mappers separando as regras de negócio da camada web</li>
-  <li><b>Testes com JUnit 5</b> nas regras de domínio, nos repositórios (<code>@DataJpaTest</code> com H2 em memória) e nos cadastros com <b>Mockito</b>, e documentação dos endpoints com <b>Swagger</b></li>
-  <li><b>Próximos passos:</b> testes do fluxo de atendimento e finalização, <code>docker-compose</code> com o MySQL e deploy na AWS</li>
+  <li><b>Testes com JUnit 5</b> nas regras de domínio (atendimento, estoque e pagamento), nos repositórios (<code>@DataJpaTest</code> com H2 em memória) e nos cadastros com <b>Mockito</b>, e documentação dos endpoints com <b>Swagger</b></li>
+  <li><b>Próximos passos:</b> testes dos casos de uso de atendimento e finalização, <code>docker-compose</code> com o MySQL e deploy na AWS</li>
 </ul>
 <br />
 <!-- PROJECT CARD ▸ LoginSystem -->
@@ -108,8 +108,8 @@ status:        🟢 disponível para Estágio / Desenvolvedor Júnior Back-end J
   <li>Sistema de autenticação com Spring Boot e Spring Security, em desenvolvimento — <a href="https://github.com/thiagohenriquebdev/LoginAuth">ver repositório</a></li>
   <li><b>Login com JWT</b> em <code>/auth/login</code>: token assinado com validade, conferido a cada requisição por um filtro próprio, em uma API <b>stateless</b></li>
   <li>Usuários no <b>MySQL</b> com <code>UserDetails</code> e <code>UserDetailsService</code>, senha verificada com <b>BCrypt</b></li>
-  <li>Perfis de acesso (<code>ADMIN</code> / <code>DEVELOPER</code> / <code>USER</code>) com rotas restritas por <code>@PreAuthorize</code></li>
-  <li><b>Cadastro de usuário</b> com Bean Validation e senha salva com hash, em camadas inspiradas em DDD (casos de uso, mapper e domínio separado do JPA)</li>
+  <li>Perfis de acesso (<code>ADMIN</code> / <code>DEVELOPER</code> / <code>USER</code>) com busca, listagem, alteração de perfil e exclusão de usuários só para <code>ADMIN</code></li>
+  <li><b>Cadastro de usuário</b> com Bean Validation, senha salva com hash e <code>409 Conflict</code> para nome repetido, em camadas inspiradas em DDD (casos de uso, mapper e domínio separado do JPA)</li>
   <li><b>Próximos passos:</b> respostas 401/403 em JSON, testes automatizados e <b>refresh token</b> em cookie com logout</li>
 </ul>
 <!-- ═══════════════════════ 04 · TELEMETRY ═══════════════════════ -->
